@@ -2,35 +2,32 @@
 
 # Hi, I'm Farouk Za3za3 👋
 
-### Business solutions developer · Frontend instructor
+### Business solutions developer · Full-stack · Angular
 
-*I teach beginners frontend from zero and turn every class into something they can open, play with and test themselves.*
+*I build clean, fast and well-structured apps, from the interface to the logic behind it.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-farouk--zaazaa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/farouk-zaazaa/)
-
 
 </div>
 
 ---
 
-## 🧑‍🏫 What I do
+## 👨‍💻 What I do
 
-- **Teach frontend from scratch** with HTML, CSS, JavaScript, TypeScript and Angular, one weekly session at a time.
-- **Work as a business solutions developer**, building software for real business needs.
-- **Build full-stack apps** end to end: UI, logic and data.
-- **Turn lessons into interactive recaps** with live demos, quizzes, quick notes and interview questions, in English and Arabic.
+- **Build business solutions** that turn real requirements into working software.
+- **Develop full-stack apps** end to end: UI, logic and data.
+- **Care about frontend quality**: typed code, small components, accessible and responsive interfaces, and motion that feels smooth.
 
 ## 🚀 Featured project
 
 ### 📘 Recap Portal
-A view-only portal I built that holds every week of my frontend course in one place.
+A view-only web portal I designed and built from scratch.
 
-- Interactive recap for each week, with a full-screen mode
-- Quizzes with explanations, quick notes, interview questions and homework
-- Downloadable whiteboard notes (PNG and Excalidraw), print-friendly pages
-- English and Arabic (RTL), light and dark mode
-- Built with **Angular 21**, **PrimeNG**, **Tailwind CSS**, signals and ngx-translate
-
+- **Angular 21** with standalone components, signals and zoneless change detection
+- **PrimeNG** and **Tailwind CSS v4**, with a custom design system and light and dark themes
+- English and Arabic (RTL) through ngx-translate, with all content driven from JSON files
+- Interactive pages, quizzes, downloadable notes and print-friendly layouts
+- Content pipeline script and CI-free deploys: every push to `main` goes live on Vercel
 
 ## 🛠️ Toolbox
 
@@ -40,22 +37,23 @@ A view-only portal I built that holds every week of my frontend course in one pl
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-## 📚 Currently
+## 🎯 Currently
 
-- 🎓 Teaching the frontend course week by week
-- 🧩 Growing the Recap Portal with every new class
-- 🌍 Making learning material work in Arabic and English
+- 🧩 Growing the Recap Portal
+- 📐 Sharpening Angular architecture and design-system skills
+- 🌍 Building interfaces that work in both English and Arabic
 
 ## 📫 Let's connect
 
-Find me on [LinkedIn](https://www.linkedin.com/in/farouk-zaazaa/). Questions about the course or the portal are welcome.
+Find me on [LinkedIn](https://www.linkedin.com/in/farouk-zaazaa/).
 
 <div align="center">
 
-*Learn it, draw it, play with it, then explain it to someone else.* ✍️
+*Write simple code. Make it smooth. Ship it.* ✨
 
 </div>
