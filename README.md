@@ -16,7 +16,7 @@
 ## 🧑‍🏫 What I do
 
 - **Teach frontend from scratch** with HTML, CSS, JavaScript, TypeScript and Angular, one weekly session at a time.
-- **Work as a business solutions developer** at a company in the banking sector, building software for real business needs.
+- **Work as a business solutions developer**, building software for real business needs.
 - **Build full-stack apps** end to end: UI, logic and data.
 - **Turn lessons into interactive recaps** with live demos, quizzes, quick notes and interview questions, in English and Arabic.
 
