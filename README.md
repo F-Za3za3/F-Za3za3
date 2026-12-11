@@ -16,12 +16,13 @@
 
 - **Build business solutions** that turn real requirements into working software.
 - **Develop full-stack apps** end to end: UI, logic and data.
+- **Teach frontend on the side**, helping beginners learn it from scratch.
 - **Care about frontend quality**: typed code, small components, accessible and responsive interfaces, and motion that feels smooth.
 
 ## 🚀 Featured project
 
 ### 📘 Recap Portal
-A view-only web portal I designed and built from scratch.
+A view-only web portal I designed and built from scratch to hold the weekly recaps of the frontend course I teach.
 
 - **Angular 21** with standalone components, signals and zoneless change detection
 - **PrimeNG** and **Tailwind CSS v4**, with a custom design system and light and dark themes
