@@ -19,17 +19,6 @@
 - **Teach frontend on the side**, helping beginners learn it from scratch.
 - **Care about frontend quality**: typed code, small components, accessible and responsive interfaces, and motion that feels smooth.
 
-## 🚀 Featured project
-
-### 📘 Recap Portal
-A view-only web portal I designed and built from scratch to hold the weekly recaps of the frontend course I teach.
-
-- **Angular 21** with standalone components, signals and zoneless change detection
-- **PrimeNG** and **Tailwind CSS v4**, with a custom design system and light and dark themes
-- English and Arabic (RTL) through ngx-translate, with all content driven from JSON files
-- Interactive pages, quizzes, downloadable notes and print-friendly layouts
-- Content pipeline script and CI-free deploys: every push to `main` goes live on Vercel
-
 ## 🛠️ Toolbox
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
@@ -43,11 +32,13 @@ A view-only web portal I designed and built from scratch to hold the weekly reca
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-## 🎯 Currently
+## 🎯 Currently growing in
 
-- 🧩 Growing the Recap Portal
-- 📐 Sharpening Angular architecture and design-system skills
-- 🌍 Building interfaces that work in both English and Arabic
+- 🌐 **Web development**: deeper Angular, TypeScript and modern CSS, building real projects end to end
+- 🤖 **AI-assisted development**: using AI tools to plan, build, review and ship faster without losing control of the code
+- 🧱 **Code structure**: clean architecture, small focused components, clear folders and guides that keep a project easy to grow
+- ⚡ **Quality and performance**: accessibility, responsive design, smooth motion and fast builds
+- 🌍 **Multilingual interfaces**: apps that work in both English and Arabic (RTL)
 
 ## 📫 Let's connect
 
