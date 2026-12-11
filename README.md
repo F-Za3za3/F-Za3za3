@@ -2,12 +2,12 @@
 
 # Hi, I'm Farouk Za3za3 👋
 
-### Full-stack developer · Frontend instructor
+### Business solutions developer · Frontend instructor
 
 *I teach beginners frontend from zero and turn every class into something they can open, play with and test themselves.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-farouk--zaazaa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/farouk-zaazaa/)
-[![Recap Portal](https://img.shields.io/badge/Recap%20Portal-live-A33D55?style=for-the-badge&logo=angular&logoColor=white)](https://recap-portal.vercel.app/)
+
 
 </div>
 
@@ -16,13 +16,14 @@
 ## 🧑‍🏫 What I do
 
 - **Teach frontend from scratch** with HTML, CSS, JavaScript, TypeScript and Angular, one weekly session at a time.
+- **Work as a business solutions developer** at a company in the banking sector, building software for real business needs.
 - **Build full-stack apps** end to end: UI, logic and data.
 - **Turn lessons into interactive recaps** with live demos, quizzes, quick notes and interview questions, in English and Arabic.
 
 ## 🚀 Featured project
 
 ### 📘 Recap Portal
-A view-only portal that holds every week of my frontend course in one place.
+A view-only portal I built that holds every week of my frontend course in one place.
 
 - Interactive recap for each week, with a full-screen mode
 - Quizzes with explanations, quick notes, interview questions and homework
@@ -30,7 +31,6 @@ A view-only portal that holds every week of my frontend course in one place.
 - English and Arabic (RTL), light and dark mode
 - Built with **Angular 21**, **PrimeNG**, **Tailwind CSS**, signals and ngx-translate
 
-👉 **[recap-portal.vercel.app](https://recap-portal.vercel.app/)**
 
 ## 🛠️ Toolbox
 
